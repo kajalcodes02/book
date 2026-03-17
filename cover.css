@@ -1,0 +1,84 @@
+{margin:0; padding:0;
+}
+body{
+    background-color: rgb(68, 76, 126) ;
+    border: 10px  double white;
+    height: 150vh;
+}
+#image{
+    height: 200px;
+    width: 100px;
+}
+h1{
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    justify-content: right;
+   font-style: italic;
+   font-size: 100px;
+    color: white;
+}
+#logo{
+    background-color: rgb(223, 217, 223);
+    color:rgb(12, 2, 2);
+    height: 100px;
+    width: 100px;
+    display: flex;
+    justify-content:center;    
+    align-items: center;
+    border-radius: 50%;
+    display: flex;
+    font-size: 30px;
+    font-weight: bold;
+    top:10px;
+    right: 20px;
+    position: absolute;
+}
+#author{
+    color: white;
+    font-size: 40px;
+    display: flex;
+    justify-content: right;
+    align-items: bottom;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
+footer{
+    color: white;
+    font-size: 50px;
+   position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    padding: 40px;
+    font-size: 18px;
+   background-color: rgb(68, 76, 126);
+}
+#date{
+    color: white;
+    font-size: 30px;
+    display: flex;
+    justify-content: left;
+    align-items: bottom;
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+}
+#button{
+   background-color: rgb(68, 76, 126);
+    ;
+    color:white;
+    border: 5px solid white;
+    border-radius: 20%;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    position: fixed;
+    bottom: 100px;
+    right: 20px;
+   
+}
+
+ 

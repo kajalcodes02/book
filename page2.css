@@ -1,0 +1,57 @@
+{
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: rgb(68, 76, 126) ;
+    border: 10px  double white;
+    height: 150vh;
+    
+}
+iframe{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: 20px;
+    right:200px;
+     width:1100px;
+    height: 700px;
+    position: absolute;
+
+}
+#logo{
+    background-color: rgb(223, 217, 223);
+    color:rgb(12, 2, 2);
+    height: 100px;
+    width: 100px;
+    display: flex;
+    justify-content:center;    
+    align-items: center;
+    border-radius: 50%;
+    display: flex;
+    font-size: 30px;
+    font-weight: bold;
+    top:10px;
+    right: 20px;
+    position: absolute;
+}
+#points{
+    color: white;
+    font-size: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 800px;
+    right: 500px;
+}
+#heading{
+    color: white;
+    font-size: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 700px;
+    right: 700px;
+}
